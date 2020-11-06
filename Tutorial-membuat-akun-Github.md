@@ -1,1 +1,1 @@
-1.Pertama kita 
+1.Pertama kita buka Webside Github terlebih dahulu, kemudian klik di bagian 
