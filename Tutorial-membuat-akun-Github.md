@@ -1,0 +1,1 @@
+1.Pertama kita 
