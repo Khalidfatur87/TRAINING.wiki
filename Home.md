@@ -1,7 +1,7 @@
 1. Membuat User, yaitu dengan cara memasukan perintah /sbin/useradd namauser ini untuk debian 10, kalau untuk debian 9 cukup dengan perintah useradd namauser
 Contoh :  /sbin/useradd computer.
 
- 
+ ![]( https://1.bp.blogspot.com/-k8p2szZVoHc/X6Qk_PJBgkI/AAAAAAAAKAY/vNZ4osfb1Jki-bzLBCsnyHdEsk76oQxDQCLcBGAsYHQ/s400/Screenshot_1.png)
 
 2. Membuat Group, yaitu dengan cara memasukan perintah/sbin/groupadd namagroup ini juga berlaku pada debian 10 saja, jika menggunakan debian 9 cukup dengan perintah groupadd namagroup.
 Contoh : /sbin/groupadd laptop
