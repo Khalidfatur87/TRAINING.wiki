@@ -1,6 +1,6 @@
 1. Pertama yang harus kita lakukan yaitu masuk ke webside github nya tersebut
 
-https://1.bp.blogspot.com/-TgcJ6vEL1Ok/X6fVv3CQV-I/AAAAAAAAKBw/1tewealxyeE5QBmKQtIVSXhvPcWOPXaigCLcBGAsYHQ/s669/Screenshot_8.png
+![]( https://1.bp.blogspot.com/-TgcJ6vEL1Ok/X6fVv3CQV-I/AAAAAAAAKBw/1tewealxyeE5QBmKQtIVSXhvPcWOPXaigCLcBGAsYHQ/s669/Screenshot_8.png )
 
 2. Selanjutnya kita klik Sign up untuk mendaftar, kemudian masukan Username, Email, dan juga Password yang kamu inginkan 
 
