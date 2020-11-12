@@ -91,6 +91,6 @@ jika sudah masuk akan ada bacaan [File "acne.txt" is unwritable] yang artinya ti
 
 ![](https://1.bp.blogspot.com/-4vv6gkBnqVc/X6096FoJUDI/AAAAAAAAKGs/tN2_UJzsIjshHgfXlv_sR2pyihRCgBp3ACLcBGAsYHQ/s799/Screenshot_18.png)
 
-kalo kita coba untuk mensave maka akan ada bacaan 
+kalo kita coba untuk mensave maka akan ada bacaan [ Error writing acne.txt: permission danied ] yang artinya izin di tolak 
 
 ![](https://1.bp.blogspot.com/-gbfE5Jq6rwE/X6098RluQkI/AAAAAAAAKGw/vjWi6zfU00AzZXtVeKsvLSxLaZC2O753QCLcBGAsYHQ/s799/Screenshot_19.png)
