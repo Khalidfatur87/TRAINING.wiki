@@ -57,4 +57,40 @@ Nah jika sudah tanda nya berhasil merubah permission nya
 Selanjutnya kita membahas chown apa itu chown
 Chown merupakan singkatan dari Change Owner yang artinya mengubah pemilik, chown merupakan perintah Linux yang berfungsi sebagai bisa menggubah kepemilikan suatu file atau folder ke user yang berbeda 
 
- 
+contoh :
+1. Pertama kita cek dulu folder atau direktory yang sudah kita buat sebelumnya 
+
+![](https://1.bp.blogspot.com/-B5VWvhsp1aI/X609OA2ebTI/AAAAAAAAKF0/UmHR6Xk0ZqUbIkb9-aXnQQranJEJxey6gCLcBGAsYHQ/s536/Screenshot_9.png)
+
+2. Masuk kedalam folder yang kita inginkan
+
+![](https://1.bp.blogspot.com/-1quWuWBc8DQ/X609QZV5FvI/AAAAAAAAKF4/GUhA_H_-K0MqkrNXzqAodKWUOy8f7JIAQCLcBGAsYHQ/s395/Screenshot_10.png)
+
+3. Kemudian kita cek apakah folder atau direktory tersebut sudah memiliki user, disini user nya masih root 
+
+![](https://1.bp.blogspot.com/-mzzUmKQ4p_A/X609Ssg5m1I/AAAAAAAAKF8/JJIHKLOyb_85GlFaxzJji4s3Ha5vxHHQgCLcBGAsYHQ/s466/Screenshot_11.png)
+
+4. Setelah itu barulah kita mulai memasukan user nya dengan yang sudah dibuat sebelum nya, cara nya masukan perintah **chown -R nama user:nama user namafolder **
+
+![](https://1.bp.blogspot.com/-_4bXljV8MjU/X609U7clWdI/AAAAAAAAKGA/Nkdby1HUDm8XDC0hsir9w7mSIDTuRi9OACLcBGAsYHQ/s802/Screenshot_12.png)
+
+5. Jika sudah kita cek lagi apakah user nya sudah terganti atau belum
+
+![](https://1.bp.blogspot.com/-FtvwNWpF-wQ/X609XDqnudI/AAAAAAAAKGE/dIv_o5DciwUqaEb4NuxZfNYoJM96qwb6ACLcBGAsYHQ/s460/Screenshot_13.png)
+
+6. Selanjutnya kita coba mengakses file atau folder atau direktory tersebut dengan menggunakan user lain yang juga sudah kita buat sebelunnya 
+
+![](https://1.bp.blogspot.com/-Ue259TBK7eg/X609w7mDXBI/AAAAAAAAKGc/__0TsF50E2Ag9PcD7HHLTLo7fB_56A2PwCLcBGAsYHQ/s466/Screenshot_14.png)
+
+7. Lalu kita coba untuk mengedit salah satu file 
+
+![](https://1.bp.blogspot.com/-km664tf-OEs/X6091CXNR0I/AAAAAAAAKGk/P1sFftRyxvIc94urvNNa63KXcvAg7uxAgCLcBGAsYHQ/s136/Screenshot_16.png)
+![](https://1.bp.blogspot.com/-296BX22RjyE/X6093xFT1_I/AAAAAAAAKGo/dbq6Yh7YQu4Oz9rJpQpuKbkyahsaAAR4gCLcBGAsYHQ/s735/Screenshot_17.png)
+
+jika sudah masuk akan ada bacaan [File "acne.txt" is unwritable] yang artinya tidak diberikan akses untuk menulis di dalam file tersebut  
+
+![](https://1.bp.blogspot.com/-4vv6gkBnqVc/X6096FoJUDI/AAAAAAAAKGs/tN2_UJzsIjshHgfXlv_sR2pyihRCgBp3ACLcBGAsYHQ/s799/Screenshot_18.png)
+
+kalo kita coba untuk mensave maka akan ada bacaan 
+
+![](https://1.bp.blogspot.com/-gbfE5Jq6rwE/X6098RluQkI/AAAAAAAAKGw/vjWi6zfU00AzZXtVeKsvLSxLaZC2O753QCLcBGAsYHQ/s799/Screenshot_19.png)
