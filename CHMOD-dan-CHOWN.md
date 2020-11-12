@@ -20,8 +20,10 @@ jika di jumlah total nya menjadi 7 r+w+x=7 (4+2+1=7)
 Disini ada per mission drw-r-xr-x berapakah nilai permission berikut: 
 drw-r-xr-x = 655 kenapa bisa 655 karena : drw =6, r-x=5, r-x=5.
 
-contoh 
+contoh membuat chmod
+1. Cek folder yang telah kita buat terlebih dahulu 
 
-![]( https://1.bp.blogspot.com/-k8p2szZVoHc/X6Qk_PJBgkI/AAAAAAAAKAY/vNZ4osfb1Jki-bzLBCsnyHdEsk76oQxDQCLcBGAsYHQ/s400/Screenshot_1.png)
+https://1.bp.blogspot.com/-pU-ppC6u1Oc/X608hCtilvI/AAAAAAAAKE8/cAjXaBFJSqM6WmjpUwWR71vlMds5W5iVACLcBGAsYHQ/s541/Screenshot_1.png
+
 
 
