@@ -1,16 +1,27 @@
 Saya akan menjelaskan sedikit tentang chmod dan chown 
+
 Chmod merupakan singkatan dari Change Mode (mengubah mode) perintah ini digunakan untuk mengubah file dan folder, ada tiga jenis hak akses yang biasanya dipakai pada chmod beserta simbol yaitu:
 r = read/membaca
 W = write/menulis 
 X = execute/menjalankan
 
-Nilai pada masing - masing simbol itu pun berbeda 
-r = 4
-w = 2
-x = 1 
+Nilai pada masing - masing simbol itu pun berbeda
+0 = no permission
+1 = --x = execute
+2 = -w- = write
+3 = -wx = write and execute 
+4 = r-- = read
+5 = r-x = read and execute
+6 = rw- = read and write
+7 = rwx = read, write, and execute
+
 jika di jumlah total nya menjadi 7 r+w+x=7 (4+2+1=7)
 
 Disini ada per mission drw-r-xr-x berapakah nilai permission berikut: 
 drw-r-xr-x = 655 kenapa bisa 655 karena : drw =6, r-x=5, r-x=5.
+
+contoh 
+
+![]( https://1.bp.blogspot.com/-k8p2szZVoHc/X6Qk_PJBgkI/AAAAAAAAKAY/vNZ4osfb1Jki-bzLBCsnyHdEsk76oQxDQCLcBGAsYHQ/s400/Screenshot_1.png)
 
 
