@@ -1,4 +1,4 @@
-Chmod merupakan singkatan dari Change Mode (mengubah mode) perintah ini digunakan untuk mengubah hak akses atau permission file dan folder, ada tiga jenis hak akses yang biasanya dipakai pada chmod beserta simbol yaitu:
+* Chmod merupakan singkatan dari Change Mode (mengubah mode) perintah ini digunakan untuk mengubah hak akses atau permission file dan folder, ada tiga jenis hak akses yang biasanya dipakai pada chmod beserta simbol yaitu:
 r = read/membaca
 W = write/menulis 
 X = execute/menjalankan
@@ -55,7 +55,7 @@ contoh 2 mengubah permission (chmod) dengan permission **765**
 Nah jika sudah tanda nya berhasil merubah permission nya 
 
 Selanjutnya kita membahas chown apa itu chown
-Chown merupakan singkatan dari Change Owner yang artinya mengubah pemilik, chown merupakan perintah Linux yang berfungsi sebagai bisa menggubah kepemilikan suatu file atau folder ke user yang berbeda 
+* Chown merupakan singkatan dari Change Owner yang artinya mengubah pemilik, chown merupakan perintah Linux yang berfungsi sebagai bisa menggubah kepemilikan suatu file atau folder ke user yang berbeda 
 
 contoh :
 1. Pertama kita cek dulu folder atau direktory yang sudah kita buat sebelumnya 
