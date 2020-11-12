@@ -15,7 +15,7 @@ Nilai pada masing - masing simbol itu pun berbeda
 
 jika di jumlah total nya menjadi 7 r+w+x=7 (4+2+1=7)
 
-Disini ada per mission drw-r-xr-x berapakah nilai permission berikut: 
+Disini ada per mission -rw-r-xr-x berapakah nilai permission berikut: 
 drw-r-xr-x = 655 kenapa bisa 655 karena : drw =6, r-x=5, r-x=5.
 
 contoh mengubah permission (chmod)
@@ -27,3 +27,12 @@ contoh mengubah permission (chmod)
 
 ![](https://1.bp.blogspot.com/-vTq-5yiiDxk/X608r0MFInI/AAAAAAAAKFE/8bGJVS0cnJsYgMzkfQ9PGnOB0xOL1ofTQCLcBGAsYHQ/s503/Screenshot_3.png)
 
+3. Kemudian kita ubah permissionnya menjadi 655 dengan perintah seperti gambar dibawah, di sini saya ubah semua permission pada file yang ada di folser itu dengan permission yang sama
+
+![](https://1.bp.blogspot.com/-RiktmmrdB_A/X608uEraxyI/AAAAAAAAKFI/tEndeH1ATMQbhvn0zivs1eM75f_WoLSlwCLcBGAsYHQ/s572/Screenshot_4.png)
+
+4. Jika sudah kita lihat lagi dengan mengecek permission yang telah kita buat tadi menjadi 655
+
+![](https://1.bp.blogspot.com/-htkoDaJWGAM/X6084t7iFDI/AAAAAAAAKFU/MZBD7-Kq7d4n4K8nBPAEiyiZUIQIS_OwACLcBGAsYHQ/s499/Screenshot_5.png)
+
+5. 
