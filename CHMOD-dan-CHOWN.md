@@ -23,7 +23,7 @@ drw-r-xr-x = 655 kenapa bisa 655 karena : drw =6, r-x=5, r-x=5.
 contoh membuat chmod
 1. Cek folder yang telah kita buat terlebih dahulu 
 
-https://1.bp.blogspot.com/-pU-ppC6u1Oc/X608hCtilvI/AAAAAAAAKE8/cAjXaBFJSqM6WmjpUwWR71vlMds5W5iVACLcBGAsYHQ/s541/Screenshot_1.png
+![](https://1.bp.blogspot.com/-pU-ppC6u1Oc/X608hCtilvI/AAAAAAAAKE8/cAjXaBFJSqM6WmjpUwWR71vlMds5W5iVACLcBGAsYHQ/s541/Screenshot_1.png)
 
-
+2. Lalu kita masuk ke folder yang ingin di ubah permissionnya
 
