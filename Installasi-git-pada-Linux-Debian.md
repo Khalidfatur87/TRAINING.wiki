@@ -15,8 +15,8 @@
 
 ![](https://1.bp.blogspot.com/-mx601ifm3p0/X7FQvDeF0FI/AAAAAAAAKH0/k2dQoaJE9esED7vvWuz3OmQdYQtsoT-0ACLcBGAsYHQ/s514/Screenshot_20.5.png)
 
-SELESAI
-
 5. Apabila kita sudah selesai menginstall git nya kemudian kita cek terlebih dahulu dengan perintah **git --version** dan untuk menlihat versi git nya. 
 
 ![](https://1.bp.blogspot.com/-1ov4a1YGv6E/X7FQ2fduegI/AAAAAAAAKIA/NMAjcUYYwo8-6XBsqqkWkidQLqz5rqm1QCLcBGAsYHQ/s329/Screenshot_21.6.png)
+
+SELESAI
