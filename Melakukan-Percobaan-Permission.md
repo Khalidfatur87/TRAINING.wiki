@@ -54,4 +54,6 @@ Selanjutnya membuat file pada tiap - tiap direktory yang sudah di buat
 
    Kemudian cek dengan perintah $ ls -lah 
 
-![](https://1.bp.blogspot.com/-HwqUxNPqFL4/X7aKsOKPCaI/AAAAAAAAKK8/4HmtB-G3RkYkGbhVP5-Vel-sPjrhLsvCgCLcBGAsYHQ/s513/Screenshot_20.png)
+![](https://1.bp.blogspot.com/-D2BM2MXWSDU/X7aN2MH1dZI/AAAAAAAAKLs/Jhcx3qyIg9k-32STlkhItmM0YhP8GcOegCLcBGAsYHQ/s478/Screenshot_21.png)
+
+Jika sudah barulah kita akan mencoba mengubah permission pada file 
