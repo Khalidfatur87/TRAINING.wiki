@@ -1,8 +1,8 @@
-1. Disini saya buat terlebih dahulu user dengan perintah_ $ useradd namauser _
+1. Disini saya buat terlebih dahulu user dengan perintah _ $ useradd namauser _
 
 ![](https://1.bp.blogspot.com/-cXDYTNKLlmA/X7Xle5qQedI/AAAAAAAAKJ0/dZX5jIXb50cQKIC0WoP4Zb0myUgvVyyUQCLcBGAsYHQ/s335/Screenshot_8.png)
 
-   Kemudian cek dengan perintah_ $ cat /etc/group_
+   Kemudian cek dengan perintah _ $ cat /etc/group_
 
 ![](https://1.bp.blogspot.com/-f8zpm13AOuw/X7Xlg_1M1UI/AAAAAAAAKJ4/tWrlHMdNEbobvnM2iVgrGmI1nOS0X01pQCLcBGAsYHQ/s325/Screenshot_9.png)
 
@@ -22,6 +22,6 @@
 
 ![](https://1.bp.blogspot.com/-nK9Kj9gjHwU/X7XltAM9fzI/AAAAAAAAKKI/962YImPVbXYiz9j2ElrV4y2A6KtmxfMPACLcBGAsYHQ/s218/Screenshot_13.png)
 
-3. Lalu kita buat folder nya dengan perintah $ mkdir namafolder 
+3. Lalu kita buat folder nya dengan perintah _$ mkdir namafolder_
 
 ![](https://1.bp.blogspot.com/-86eAHBSrXzo/X7Xlw5UK9vI/AAAAAAAAKKQ/2Urkr83puTUEx3FEYNc-JH9nBwmUS2GngCLcBGAsYHQ/s453/Screenshot_14.png)
