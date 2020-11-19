@@ -1,8 +1,8 @@
-1. Disini saya buat terlebih dahulu user dengan perintah $ useradd namauser 
+1. Disini saya buat terlebih dahulu user dengan perintah_ $ useradd namauser _
 
 ![](https://1.bp.blogspot.com/-cXDYTNKLlmA/X7Xle5qQedI/AAAAAAAAKJ0/dZX5jIXb50cQKIC0WoP4Zb0myUgvVyyUQCLcBGAsYHQ/s335/Screenshot_8.png)
 
-   Kemudian cek dengan perintah $ cat /etc/group
+   Kemudian cek dengan perintah_ $ cat /etc/group_
 
 ![](https://1.bp.blogspot.com/-f8zpm13AOuw/X7Xlg_1M1UI/AAAAAAAAKJ4/tWrlHMdNEbobvnM2iVgrGmI1nOS0X01pQCLcBGAsYHQ/s325/Screenshot_9.png)
 
@@ -10,11 +10,11 @@
 
 ![](https://1.bp.blogspot.com/-2KmZsKBzg1c/X7Xljh_E1LI/AAAAAAAAKJ8/bJwBtCoogOwLByuh2_VrTDov2E0cUbJ9QCLcBGAsYHQ/s129/Screenshot_10.png)
 
-2. Selanjutnya buat groupnya dengan perintah $ groupadd namagroup 
+2. Selanjutnya buat groupnya dengan perintah _$ groupadd namagroup_ 
  
 ![](https://1.bp.blogspot.com/-UXxWCHDsVaA/X7XlmVEHLQI/AAAAAAAAKKA/p_CulqK5CRkY7_JZKGrAEa_pe2tF4fzXACLcBGAsYHQ/s435/Screenshot_11.png)
 
-   Kemudian cek dengan perintah $ cat /etc/group
+   Kemudian cek dengan perintah _$ cat /etc/group_
 
 ![](https://1.bp.blogspot.com/--FUrHko34VI/X7Xloyu3pnI/AAAAAAAAKKE/2wR2rRtggXEMGIenKL-0-lbn5xupwaAzACLcBGAsYHQ/s327/Screenshot_12.png)
 
