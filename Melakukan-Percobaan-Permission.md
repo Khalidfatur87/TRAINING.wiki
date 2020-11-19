@@ -25,3 +25,7 @@
 3. Lalu kita buat folder nya dengan perintah _$ mkdir namafolder_
 
 ![](https://1.bp.blogspot.com/-86eAHBSrXzo/X7Xlw5UK9vI/AAAAAAAAKKQ/2Urkr83puTUEx3FEYNc-JH9nBwmUS2GngCLcBGAsYHQ/s453/Screenshot_14.png)
+
+4. Jika sudah kita 
+
+![](https://1.bp.blogspot.com/-PMCJJa_JxnM/X7Xl0EmvP6I/AAAAAAAAKKU/ixnA8rc6oDYcKossMacknqO8PDuRso3IQCLcBGAsYHQ/s766/Screenshot_15.png)
