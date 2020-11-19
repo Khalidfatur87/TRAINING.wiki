@@ -26,6 +26,32 @@
 
 ![](https://1.bp.blogspot.com/-86eAHBSrXzo/X7Xlw5UK9vI/AAAAAAAAKKQ/2Urkr83puTUEx3FEYNc-JH9nBwmUS2GngCLcBGAsYHQ/s453/Screenshot_14.png)
 
-4. Jika sudah kita 
+4. Setelah selesai lalu masukan folder sebagai home direktori dari yang sudah kita buat di atas dengan perintah $ -a namauser -d namafolder -G namagroup
 
 ![](https://1.bp.blogspot.com/-PMCJJa_JxnM/X7Xl0EmvP6I/AAAAAAAAKKU/ixnA8rc6oDYcKossMacknqO8PDuRso3IQCLcBGAsYHQ/s766/Screenshot_15.png)
+
+5. Kemudian kita lakukan pengecekan dengan perintah $ cat /etc/group
+
+![](https://1.bp.blogspot.com/-FUZ4RTbP8x4/X7aKhfQ9DVI/AAAAAAAAKKs/pmJV2H81hckb_Vgo1b6UQZsKyw_DMFGewCLcBGAsYHQ/s339/Screenshot_16.png)
+
+   setelah itu akan muncul hasil konfigurasi nya 
+
+![](https://1.bp.blogspot.com/-ub1mKc9vyn0/X7aKjw5hh_I/AAAAAAAAKKw/-gmU1b4Iweoluwn-fN9lfvjOweDulm-0QCLcBGAsYHQ/s488/Screenshot_17.png)
+
+Selanjutnya membuat file pada tiap - tiap direktory yang sudah di buat 
+
+1. Direktory Developer_dan_Programer, disini kita masuk ke direktory tersebut terlaebiah dahulu dengan perintah $ cd namadirektory, lalu dengan membuat filenya masukan perintah $ touch namafile
+
+![](https://1.bp.blogspot.com/-_y6GHRf5sHI/X7aKm02sxcI/AAAAAAAAKK0/f_J-rRpfryAAws2cUqEJdA8qELhrzUQ6gCLcBGAsYHQ/s595/Screenshot_18.png)
+
+   Kemudian cek dengan perintah $ ls -lah
+
+![](https://1.bp.blogspot.com/-mxI2d2KKAOA/X7aKpa06Z7I/AAAAAAAAKK4/MNqXglkxNXAGVKkK0xaVl9Bs1PmQ4U_kwCLcBGAsYHQ/s507/Screenshot_19.png)
+
+2. Direktory Network_Enggineer, sama seperti sebelumnya kita buat juga file di dalam direktori nya 
+
+![](https://1.bp.blogspot.com/-HwqUxNPqFL4/X7aKsOKPCaI/AAAAAAAAKK8/4HmtB-G3RkYkGbhVP5-Vel-sPjrhLsvCgCLcBGAsYHQ/s513/Screenshot_20.png)
+
+   Kemudian cek dengan perintah $ ls -lah 
+
+![](https://1.bp.blogspot.com/-HwqUxNPqFL4/X7aKsOKPCaI/AAAAAAAAKK8/4HmtB-G3RkYkGbhVP5-Vel-sPjrhLsvCgCLcBGAsYHQ/s513/Screenshot_20.png)
