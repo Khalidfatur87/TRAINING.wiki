@@ -93,6 +93,12 @@ Selanjutnya kita coba untuk mengedit file Nertwork1.txt dengan user tegar apakah
 
 ![](https://1.bp.blogspot.com/-c-C3CYTO__w/X7itVENmYxI/AAAAAAAAKMw/TptmDSV6eLwVnNhG5ko-EYcov3kbl2x4QCLcBGAsYHQ/s624/Screenshot_31.png)
 
-Di sini ter dapat bacaan 
+Jika sudah masuk akan ada bacaan [File "Nertwork1.txt" is unwritable] yang artinya tidak diberikan akses untuk menulis di dalam file tersebut karena akses user tegar hanya Read 
 
 ![](https://1.bp.blogspot.com/-M46qI89AG0o/X7itVTcE0WI/AAAAAAAAKM0/Rd0XczaWqJM6Uw1Zdzbdl_7d7NdVBipHwCLcBGAsYHQ/s800/Screenshot_32.png)
+
+coba kita tulis bebas apakah bisa di save 
+
+![](https://1.bp.blogspot.com/-jtFcMAyToC8/X7itVxNQr7I/AAAAAAAAKM4/h31SBi7rz30Pa09myzKV4DzUtcaAf5P0ACLcBGAsYHQ/s801/Screenshot_33.png)
+
+
