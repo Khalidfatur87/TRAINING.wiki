@@ -67,4 +67,32 @@ sesudah
 
 ![](https://1.bp.blogspot.com/-L_E1Hn85Ij8/X7aKs__mOEI/AAAAAAAAKLI/dOrd3EEUQccTMo4-wmlY4xxzqkj8plMCQCLcBGAsYHQ/s635/Screenshot_23.png)  
 
-* 
+* Disini saya juga akan menambahkan lokasi user untuk file dengan perintah _$ chown namauser nama file_ 
+
+![](https://1.bp.blogspot.com/-e1EurWjZcuo/X7itThWKR_I/AAAAAAAAKMY/lFAvNij41GAilUGixSAH6QwE4nIPU4ZBwCLcBGAsYHQ/s599/Screenshot_24.png)
+
+Jika sudah kita akan coba permission dengan mengedit di dalam file Nertwork1.txt dengan user root 
+
+![](https://1.bp.blogspot.com/-fX325_VZNdk/X7itTlToy7I/AAAAAAAAKMc/QWu1jw7zgmIwEOOAwyp7yr25WraQ2ue_wCLcBGAsYHQ/s512/Screenshot_25.png)
+
+![](https://1.bp.blogspot.com/-w3sqKMufmTw/X7itTckYeZI/AAAAAAAAKMU/4jqJ1kKSAEcPG7a96r_0vyOrFtqH2N2MwCLcBGAsYHQ/s799/Screenshot_26.png)
+
+bisa kita lihat permission di sini berhasil atau berfungsi 
+
+![](https://1.bp.blogspot.com/-dXXlf5GNQio/X7itUG6T-UI/AAAAAAAAKMg/0jdBOUS1qosXDX4Fn0DnjbFqfdMT1AFxgCLcBGAsYHQ/s497/Screenshot_27.png)
+
+Kemudian kita coba untuk menambahkan user didalam file Nertwork1.txt 
+
+![](https://1.bp.blogspot.com/-IKWNuunxTxQ/X7itUmJiueI/AAAAAAAAKMo/71F2IPzLlJ8O1ulGtIczxSnjGurSYmiUQCLcBGAsYHQ/s606/Screenshot_29.png)
+
+Setelah itu kita juga coba mengubah permisiion file nya lagi dengan permission yang berbeda di sini saya memberikan akses kepada user tegar hanya bisa Read kita bisa lihat di permission yang telah di ubah 
+
+![](https://1.bp.blogspot.com/-zp4d_tVubEs/X7itVHA1H2I/AAAAAAAAKMs/_rh5G3_XiGwmhZzuj0dI-eQtwrjCTfgQQCLcBGAsYHQ/s622/Screenshot_30.png)
+
+Selanjutnya kita coba untuk mengedit file Nertwork1.txt dengan user tegar apakah bisa atau tidak?, masukan perintah _$ su namauser_
+
+![](https://1.bp.blogspot.com/-c-C3CYTO__w/X7itVENmYxI/AAAAAAAAKMw/TptmDSV6eLwVnNhG5ko-EYcov3kbl2x4QCLcBGAsYHQ/s624/Screenshot_31.png)
+
+Di sini ter dapat bacaan 
+
+![](https://1.bp.blogspot.com/-M46qI89AG0o/X7itVTcE0WI/AAAAAAAAKM0/Rd0XczaWqJM6Uw1Zdzbdl_7d7NdVBipHwCLcBGAsYHQ/s800/Screenshot_32.png)
