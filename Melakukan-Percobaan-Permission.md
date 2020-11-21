@@ -57,3 +57,14 @@ Selanjutnya membuat file pada tiap - tiap direktory yang sudah di buat
 ![](https://1.bp.blogspot.com/-D2BM2MXWSDU/X7aN2MH1dZI/AAAAAAAAKLs/Jhcx3qyIg9k-32STlkhItmM0YhP8GcOegCLcBGAsYHQ/s478/Screenshot_21.png)
 
 Jika sudah barulah kita akan mencoba mengubah permission pada file 
+* Disini kita akan mengubah permission pada file yang ada di direktory Network_Enggineer dengan perintah seperti dibawah, kita perhatikan permission sebelumnya dan lihat perbedaan 
+
+sebelum
+
+![](https://1.bp.blogspot.com/-ELPsrKL7Qgg/X7aKsaBiEnI/AAAAAAAAKLA/EyyMhYmU3T43UyFrahuJmVLmoeV9dPktACLcBGAsYHQ/s474/Screenshot_22.png)
+
+sesudah
+
+![](https://1.bp.blogspot.com/-L_E1Hn85Ij8/X7aKs__mOEI/AAAAAAAAKLI/dOrd3EEUQccTMo4-wmlY4xxzqkj8plMCQCLcBGAsYHQ/s635/Screenshot_23.png)  
+
+* 
