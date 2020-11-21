@@ -26,11 +26,11 @@
 
 ![](https://1.bp.blogspot.com/-86eAHBSrXzo/X7Xlw5UK9vI/AAAAAAAAKKQ/2Urkr83puTUEx3FEYNc-JH9nBwmUS2GngCLcBGAsYHQ/s453/Screenshot_14.png)
 
-4. Setelah selesai lalu masukan folder sebagai home direktori dari yang sudah kita buat di atas dengan perintah $ -a namauser -d namafolder -G namagroup
+4. Setelah selesai lalu masukan folder sebagai home direktori dari yang sudah kita buat di atas dengan perintah _$ -a namauser -d namafolder -G namagroup_
 
 ![](https://1.bp.blogspot.com/-PMCJJa_JxnM/X7Xl0EmvP6I/AAAAAAAAKKU/ixnA8rc6oDYcKossMacknqO8PDuRso3IQCLcBGAsYHQ/s766/Screenshot_15.png)
 
-5. Kemudian kita lakukan pengecekan dengan perintah $ cat /etc/group
+5. Kemudian kita lakukan pengecekan dengan perintah _$ cat /etc/group_
 
 ![](https://1.bp.blogspot.com/-FUZ4RTbP8x4/X7aKhfQ9DVI/AAAAAAAAKKs/pmJV2H81hckb_Vgo1b6UQZsKyw_DMFGewCLcBGAsYHQ/s339/Screenshot_16.png)
 
@@ -40,11 +40,11 @@
 
 Selanjutnya membuat file pada tiap - tiap direktory yang sudah di buat 
 
-1. Direktory Developer_dan_Programer, disini kita masuk ke direktory tersebut terlaebiah dahulu dengan perintah $ cd namadirektory, lalu dengan membuat filenya masukan perintah $ touch namafile
+1. Direktory Developer_dan_Programer, disini kita masuk ke direktory tersebut terlaebiah dahulu dengan perintah $ cd namadirektory, lalu dengan membuat filenya masukan perintah _$ touch namafile_
 
 ![](https://1.bp.blogspot.com/-_y6GHRf5sHI/X7aKm02sxcI/AAAAAAAAKK0/f_J-rRpfryAAws2cUqEJdA8qELhrzUQ6gCLcBGAsYHQ/s595/Screenshot_18.png)
 
-   Kemudian cek dengan perintah $ ls -lah
+   Kemudian cek dengan perintah _$ ls -lah_
 
 ![](https://1.bp.blogspot.com/-mxI2d2KKAOA/X7aKpa06Z7I/AAAAAAAAKK4/MNqXglkxNXAGVKkK0xaVl9Bs1PmQ4U_kwCLcBGAsYHQ/s507/Screenshot_19.png)
 
@@ -52,7 +52,7 @@ Selanjutnya membuat file pada tiap - tiap direktory yang sudah di buat
 
 ![](https://1.bp.blogspot.com/-HwqUxNPqFL4/X7aKsOKPCaI/AAAAAAAAKK8/4HmtB-G3RkYkGbhVP5-Vel-sPjrhLsvCgCLcBGAsYHQ/s513/Screenshot_20.png)
 
-   Kemudian cek dengan perintah $ ls -lah 
+   Kemudian cek dengan perintah _$ ls -lah_ 
 
 ![](https://1.bp.blogspot.com/-D2BM2MXWSDU/X7aN2MH1dZI/AAAAAAAAKLs/Jhcx3qyIg9k-32STlkhItmM0YhP8GcOegCLcBGAsYHQ/s478/Screenshot_21.png)
 
@@ -97,8 +97,12 @@ Jika sudah masuk akan ada bacaan [File "Nertwork1.txt" is unwritable] yang artin
 
 ![](https://1.bp.blogspot.com/-M46qI89AG0o/X7itVTcE0WI/AAAAAAAAKM0/Rd0XczaWqJM6Uw1Zdzbdl_7d7NdVBipHwCLcBGAsYHQ/s800/Screenshot_32.png)
 
-coba kita tulis bebas apakah bisa di save 
+coba kita tulis bebas apakah bisa di save, kalo kita coba untuk mensave maka akan ada bacaan [ Error writing Nertwork1.txt: permission danied ] yang artinya izin di tolak
 
 ![](https://1.bp.blogspot.com/-jtFcMAyToC8/X7itVxNQr7I/AAAAAAAAKM4/h31SBi7rz30Pa09myzKV4DzUtcaAf5P0ACLcBGAsYHQ/s801/Screenshot_33.png)
+
+Kita coba untuk melihat isi file apakah bisa atau tidak?, disini ternyata kita bisa melihat isi file yg sudah di buat sebelum nya karna user yang kita gunakan (user tegar) hanya bisa Read
+
+![](https://1.bp.blogspot.com/-qhdVlEXLAkU/X7itWHsbe4I/AAAAAAAAKM8/-t9-hS0e3rMGLyohiq-OX8qBxRcRRtWpQCLcBGAsYHQ/s225/Screenshot_34.png)
 
 
