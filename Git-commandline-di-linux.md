@@ -18,4 +18,18 @@ CONTOH :
 
 14. Setelah itu kita cek di git kita apakah file dan direktory nya sudah terbuat 
 
-Nah di sini kita masuk ke 
+Nah di sini kita masuk ke branches
+
+![](https://1.bp.blogspot.com/-0b5uIMgh7c8/X7t7KVhK0uI/AAAAAAAAKP8/5NI6AkeOXqEUOwaQa_tBF6-RL2ic8iLEgCLcBGAsYHQ/s1037/Screenshot_1.png)
+
+lalu ke your branches klik master 
+
+![](https://1.bp.blogspot.com/-ViG0fEFOo9Y/X7t7KWlqUbI/AAAAAAAAKP0/Sz5oz2TABakz0Mfs6q7ervV_MSIq8ureACLcBGAsYHQ/s1025/Screenshot_2.png)
+
+lalu ke folder/direktory yang kita buat 
+
+![](https://1.bp.blogspot.com/-ONLgUr22-Ew/X7t7KRorcsI/AAAAAAAAKP4/K5OObuHy-gM3nJc58ZOEFlLwUmM3yVizgCLcBGAsYHQ/s1022/Screenshot_3.png)
+
+kemudian kita lihat ada file yang kita buat tadi tandanya konfigurasi nya berhasil 
+
+![](https://1.bp.blogspot.com/-_pQU8EnnUJs/X7t7LKlMyZI/AAAAAAAAKQA/HMSt30WLh8QCDre6RMlucPClJTxePc6ewCLcBGAsYHQ/s1050/Screenshot_4.png)
