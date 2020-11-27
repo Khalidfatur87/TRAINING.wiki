@@ -1,3 +1,3 @@
-### **KONFIGURASI **
+### **KONFIGURASI**
 
 ***
