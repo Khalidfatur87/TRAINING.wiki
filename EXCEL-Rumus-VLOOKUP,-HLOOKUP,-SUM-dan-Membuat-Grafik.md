@@ -1,6 +1,6 @@
 Fungsi VLOOKUP digunakan untuk menampilkan data dari sebuah tabel yang disusun dalam format vertikal. Bentuk penulisan fungsinya =VLOOKUP(lookup_value, tabel_array, col_index_num) atau bisa juga dibaca =VLOOKUP(Nilai Kunci, letak table, nomor kolom). 
 
-    Sedangkan fungsi HLOOKUP digunakan untuk menampilkan data dari sebuah tabel yang disusun dalam format horizontal. Bentuk penulisan fungsinya =HLOOKUP(lookup_value, tabel_array, row_index_num) atau bisa juga dibaca =HLOOKUP(nilai kunci, letak table, nomor baris). Langsung saja kita mulai cara penggunaan nya sebagai berikut:
+Sedangkan fungsi HLOOKUP digunakan untuk menampilkan data dari sebuah tabel yang disusun dalam format horizontal. Bentuk penulisan fungsinya =HLOOKUP(lookup_value, tabel_array, row_index_num) atau bisa juga dibaca =HLOOKUP(nilai kunci, letak table, nomor baris). Langsung saja kita mulai cara penggunaan nya sebagai berikut:
 
 1. Buka Ms Office Excel yang kalian punya lalu buatlah tabel seperti dibawah.
 
