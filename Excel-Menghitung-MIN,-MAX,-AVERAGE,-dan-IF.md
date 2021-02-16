@@ -38,7 +38,9 @@ Langsung saja kita coba menggunakan rumus IF pada data nilai siswa/i sebagai con
 
 6. Menentukan TRUE OR FALSE dengan menggunakan IF, gunakan formula IF pada sel K5, masukan formula pada sel K5 dengan penulisan seperti ini =IF(I5>300,"TRUE","FALSE") kemudian enter, setelah itu copy atau drag pada sel K5 sampai K15.
 
-Catatan: untuk penggunakan koma (,) pada formula IF itu bisa berbeda-beda pada setiap Versi Microsoft Excel ada yang menggunakan titik koma (;) dan ada yang hanya koma (,) saja
+Catatan: 
+- untuk penggunakan koma (,) pada formula IF itu bisa berbeda-beda pada setiap Versi Microsoft Excel ada yang menggunakan titik koma (;) dan ada yang hanya koma (,) saja
+- untuk nilai agar kalian bisa lulus itu juga bebas 
 
 ![](https://1.bp.blogspot.com/-DvkV-LdMaN4/YCuYcfUgHbI/AAAAAAAALLY/qdXHjx28obE7pQfxGaAz0SfXwLhMFQTjwCLcBGAsYHQ/s1004/Screenshot_14.png)
 
