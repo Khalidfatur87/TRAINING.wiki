@@ -44,13 +44,14 @@ Catatan: karena posisi "Tabel Gaji" yang akan dibaca posisinya tetap, untuk meng
 
 9. Pembuatan Charts atau Grafik, masuk ke INSERT lalu pilih Recommanded Chats.
 
-
+![](https://1.bp.blogspot.com/-W8tDodHcElU/YCt9-e3ADXI/AAAAAAAALI0/b3z7TpSSbkUo-6359Ye4F4V_9rhPhAieQCLcBGAsYHQ/s782/Screenshot_13.png)
 
 10. Kemudian kalian bisa pilih Grafik mana yang kalian mau
 
-
+![](https://1.bp.blogspot.com/-Filmu93FQog/YCt-ghqCi7I/AAAAAAAALI8/yOEOrFi35MYJewDccTzPH3-fo_cQ4TMNACLcBGAsYHQ/s634/Screenshot_14.png)
 
 11. Hasil 
 
+![](https://1.bp.blogspot.com/-SjqkKHIDxyM/YCt-p-VA5yI/AAAAAAAALJA/YYuwBMmQjl0DJr1TrYXsxPu7lSFSaKU9gCLcBGAsYHQ/s1227/Screenshot_15.png)
 
 
