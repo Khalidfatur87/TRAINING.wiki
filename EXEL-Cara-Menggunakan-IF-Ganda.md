@@ -4,12 +4,12 @@
 
 Langsung saja kita coba cara penggunaan rumus fungsi if dengan tabel data di bawah:
 
-![](https://1.bp.blogspot.com/-uG-oT2z_Vu4/YDNRsg9Ck7I/AAAAAAAALNE/gCsL08iX6GMp5NdZL92YBXSCalRAVyjUgCLcBGAsYHQ/s1342/Screenshot_1.png)
+![](https://1.bp.blogspot.com/-RjALNjmmwj0/YDNXN9HhdCI/AAAAAAAALNs/0HPIxkwLY6EQvcPzNdLrlv8BQ4K5vf3cACLcBGAsYHQ/s1342/Screenshot_1.png)
 
 1. Masukan rumus fungsi If pada sel K5 seperti di bawah. Di sini saya menjelas kan sedikit rumus nya =IF(J5>=80,"Baik",IF(J5>=78,"Cukup","Kurang") jadi apabila nilai dari sel J5 itu lebih dari sama dengan 80 maka "Baik" dan apabila nilai dari sel J5 itu lebih dari sama dengan 78 maka nilai nya "cukup" apabila kurang dari itu nilainya "Kurang".
 
- ![](https://1.bp.blogspot.com/-waeEBImWBaU/YDNTy2PrT4I/AAAAAAAALNQ/n8CxkjGLsgUiW91VZrd2LtX0vclgAdPswCLcBGAsYHQ/s1338/Screenshot_2.png)
+![](https://1.bp.blogspot.com/-aQt98Mq3LLQ/YDNXRnxHXiI/AAAAAAAALNw/JWr3xUcps3QpbgM37wp2KoT3Vg5SYiYHACLcBGAsYHQ/s1338/Screenshot_2.png)
 
 2. Jika sudah tinggal di copy atau drag ke bawah seperti dibawah ini. Ini hasil dari kita menggunakan rumus if ganda.
 
-![](https://1.bp.blogspot.com/-EIwxdeWay4w/YDNUArYiLhI/AAAAAAAALNU/xmkwIB5CsvId8UkQCaZQ3D-CWdmYbYcsgCLcBGAsYHQ/s1341/Screenshot_3.png)
+![](https://1.bp.blogspot.com/-JQi1TS_ru0U/YDNXWKh10dI/AAAAAAAALN0/CpzyWwOgXaIUTg56Qw0CRQ0Z8QhF-6WDgCLcBGAsYHQ/s1341/Screenshot_3.png)
