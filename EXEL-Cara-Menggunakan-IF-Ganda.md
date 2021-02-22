@@ -1,6 +1,6 @@
-kali ini kita akan membahas cara menghitung menggunakan Rumus IF Ganda. Jadi IF ganda ini adalah fungsi rumus if exel yang di gabung kan ke dalam rumus if lain nya. Kasus itu sering di sebut dengan rumus If ganda, rumus If bertingkat, atau rumus if bercabang. Dalam istilah lain juga sering disebut Nested IF Function.
+ kali ini kita akan membahas cara menghitung menggunakan Rumus IF Ganda. Jadi IF ganda ini adalah fungsi rumus if exel yang di gabung kan ke dalam rumus if lain nya. Kasus itu sering di sebut dengan rumus If ganda, rumus If bertingkat, atau rumus if bercabang. Dalam istilah lain juga sering disebut Nested IF Function.
 
-    Cara menggunakan rumus fungsi if yaitu dengan memasukan kedalam rumus fungsi if lain nya ke dalam argumen kondisi terpenuhi dan argumen kondisi tidak terpenuhi atau kedua nya sekaligus. 
+ Cara menggunakan rumus fungsi if yaitu dengan memasukan kedalam rumus fungsi if lain nya ke dalam argumen kondisi terpenuhi dan argumen kondisi tidak terpenuhi atau kedua nya sekaligus. 
 
 Langsung saja kita coba cara penggunaan rumus fungsi if dengan tabel data di bawah:
 
