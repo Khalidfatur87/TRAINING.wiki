@@ -6,7 +6,7 @@ Langsung saja kita coba cara penggunaan rumus fungsi if dengan tabel data di baw
 
 ![](https://1.bp.blogspot.com/-uG-oT2z_Vu4/YDNRsg9Ck7I/AAAAAAAALNE/gCsL08iX6GMp5NdZL92YBXSCalRAVyjUgCLcBGAsYHQ/s1342/Screenshot_1.png)
 
-1. Masukan rumus fungsi If pada sel K5 seperti di bawah. Di sini saya menjelas kan sedikit rumus nya =IF(J5>=80,"Baik",IF(J5>=78,"Cukup","Kurang") jadi apabila nilai dari sel J5 itu lebih dari sama dengan 80 maka "Baik" dan apabila nilai dari sel J5 itu lebih dari sama dengan 78 maka nilai nya "cukup" apabila kurang dari itu nilainya "Kurang".
+1. Masukan rumus fungsi If pada sel K5 seperti di bawah. Di sini saya menjelas kan sedikit rumus nya =IF(J5>=80,"Baik",IF(J5>=78,"Cukup","Kurang") jadi apabila nilai dari sel K5 itu lebih dari sama dengan 80 maka "Baik" dan apabila nilai dari sel K5 itu lebih dari sama dengan 78 maka nilai nya "cukup" apabila kurang dari itu nilainya "Kurang".
 
  ![](https://1.bp.blogspot.com/-waeEBImWBaU/YDNTy2PrT4I/AAAAAAAALNQ/n8CxkjGLsgUiW91VZrd2LtX0vclgAdPswCLcBGAsYHQ/s1338/Screenshot_2.png)
 
