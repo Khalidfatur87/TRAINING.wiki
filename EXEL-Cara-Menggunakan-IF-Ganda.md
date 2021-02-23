@@ -9,10 +9,9 @@ Langsung saja kita coba cara penggunaan rumus fungsi Rumus IF value true dan val
 IF Value True 
 
 1. Masukan rumus fungsi If pada sel K5 seperti di bawah 
+Di sini saya menjelaskan sedikit rumus nya = IF (J5>=78,IF(J5>=80,"Baik","Cukup"),"Kurang")
 * Apabila formula if J5 lebih dari sama dengan 78 maka akan berlaku formula if ke 2 apabila nilai dari J5 kurang dari 78 maka hasil nya Value false yaitu "Kurang" 
 * Pada formula ke 2 apabila nilai J5 lebih dari sama dengan 80 maka value true "Baik" apabila kurang dari 80 maka akan keluar value false yaitu"Cukup"
-
-Di sini saya menjelaskan sedikit rumus nya = IF (J5>=78,IF(J5>=80,"Baik","Cukup"),"Kurang")
 
 ![](https://1.bp.blogspot.com/-WI0ggu3XcH4/YDSggBZlVBI/AAAAAAAALOI/YjhwO4KlYEw0KYTPn8tGAcdTaRryn5JUACLcBGAsYHQ/s1235/Screenshot_2.1.png)
 
