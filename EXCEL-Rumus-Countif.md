@@ -1,6 +1,6 @@
 Fungsi dari rumus countif yaitu untuk menghitung jumlah data dengan format angka. Fungsi rumus countif adalah fungsi excel yang digunakan untuk memecahkan atau menghitung jumlah cell berdasarkan jumlah syarat/kriteria tunggal.
 
-**PENGGUNAAN RUMUS COUNTIF **
+**PENGGUNAAN RUMUS COUNTIF**
 
 ![](https://1.bp.blogspot.com/-qDPKNSgFRwA/YDnhrdvsDwI/AAAAAAAALTg/orEHWUtI8EYZt2fOL96JJ5BlEupcRxtfwCLcBGAsYHQ/s683/Screenshot_1.png)
 
